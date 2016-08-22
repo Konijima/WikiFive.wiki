@@ -1,4 +1,3 @@
-![](http://konijima.com/WikiV.png)   
 ### Lists:
 * [Blip Sprites](https://github.com/Konijima/WikiFive/wiki/Blip-Sprites)  
 * Driving Styles  

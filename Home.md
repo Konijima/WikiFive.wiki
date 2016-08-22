@@ -1,6 +1,6 @@
 * [Blip Sprites](https://github.com/Konijima/WikiFive/wiki/Blip-Sprites)  
 * [Driving Styles](https://github.com/Konijima/WikiFive/wiki/Driving-Styles)
-* [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/)
+* [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/Parachute-Tints)
 * [Parachute States](https://github.com/Konijima/WikiFive/wiki/)
 * [Parachute Landing Types](https://github.com/Konijima/WikiFive/wiki/)
 * [Ped Hash](https://github.com/Konijima/WikiFive/wiki/)

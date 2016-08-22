@@ -1,6 +1,6 @@
 ![](http://konijima.com/WikiV.png)   
 ### Lists:
-* Blip Sprites  
+* [Blip Sprites](https://github.com/Konijima/WikiFive/wiki/Blip-Sprites)  
 * Driving Styles  
 * Parachute Tints  
 * Parachute States  

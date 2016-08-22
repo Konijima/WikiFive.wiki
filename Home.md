@@ -1,17 +1,14 @@
-### Lists:
 * [Blip Sprites](https://github.com/Konijima/WikiFive/wiki/Blip-Sprites)  
-* Driving Styles  
-* Parachute Tints  
-* Parachute States  
-* Parachute Landing Types  
-* Ped Hash  
-* Ped Bones  
-* Pickup Types  
-* Ragdoll Types  
-* Speech Modifiers  
-* Vehicle Hash  
-* Vehicle Bones  
-* Vehicle Driving Flags  
-* Weathers  
-
-***
+* [Driving Styles](https://github.com/Konijima/WikiFive/wiki/)
+* [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/)
+* [Parachute States](https://github.com/Konijima/WikiFive/wiki/)
+* [Parachute Landing Types](https://github.com/Konijima/WikiFive/wiki/)
+* [Ped Hash](https://github.com/Konijima/WikiFive/wiki/)
+* [Ped Bones](https://github.com/Konijima/WikiFive/wiki/)
+* [Pickup Types](https://github.com/Konijima/WikiFive/wiki/)
+* [Ragdoll Types](https://github.com/Konijima/WikiFive/wiki/)
+* [Speech Modifiers](https://github.com/Konijima/WikiFive/wiki/)
+* [Vehicle Hash](https://github.com/Konijima/WikiFive/wiki/)
+* [Vehicle Bones](https://github.com/Konijima/WikiFive/wiki/)
+* [Vehicle Driving Flags](https://github.com/Konijima/WikiFive/wiki/)
+* [Weathers](https://github.com/Konijima/WikiFive/wiki/)

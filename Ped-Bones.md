@@ -1,3 +1,7 @@
+### Usage: [View Native Db Reference](http://www.dev-c.com/nativedb/func/info/3f428d08be5aae31)
+`int GET_PED_BONE_INDEX(Ped ped, int boneId)`
+***
+
 > SKEL_ROOT = 0
 
 > SKEL_Pelvis = 11816

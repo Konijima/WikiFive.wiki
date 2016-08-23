@@ -1,6 +1,5 @@
 ![WikiV](https://camo.githubusercontent.com/f8a966ec6c29903673fb7061debbfa1c3a6d2c39/687474703a2f2f6b6f6e696a696d612e636f6d2f57696b69562e706e67)  
 ### Lists:
-[Alignments](https://github.com/Konijima/WikiFive/wiki/Alignments)  
 [Audio Flags](https://github.com/Konijima/WikiFive/wiki/Audio-Flags)  
 [Buttons](https://github.com/Konijima/WikiFive/wiki/Buttons)  
 [Blip Colors](https://github.com/Konijima/WikiFive/wiki/Blip-Colors)  
@@ -11,6 +10,7 @@
 [Fonts](https://github.com/Konijima/WikiFive/wiki/Fonts)  
 [Helmet Types](https://github.com/Konijima/WikiFive/wiki/Helmet-Types)  
 [Intersect Options](https://github.com/Konijima/WikiFive/wiki/Intersect-Options)  
+[Justify Types](https://github.com/Konijima/WikiFive/wiki/Justify-Types)  
 [KeyCodes](https://github.com/Konijima/WikiFive/wiki/KeyCodes)  
 [Marker Types](https://github.com/Konijima/WikiFive/wiki/Marker-Types)  
 [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/Parachute-Tints)  

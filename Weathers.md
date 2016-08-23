@@ -1,23 +1,29 @@
-> CLEAR
+> Unknown = -1
 
-> EXTRASUNNY
+> ExtraSunny = 0
 
-> CLOUDS
+> Clear = 1
 
-> OVERCAST
+> Clouds = 2
 
-> RAIN
+> Smog = 3
 
-> CLEARING
+> Foggy = 4
 
-> THUNDER
+> Overcast = 5
 
-> SMOG
+> Raining = 6
 
-> FOGGY
+> ThunderStorm = 7
 
-> XMAS
+> Clearing = 8
 
-> SNOWLIGHT
+> Neutral = 9
 
-> BLIZZARD
+> Snowing = 10
+
+> Blizzard = 11
+
+> Snowlight = 12
+
+> Christmas = 13

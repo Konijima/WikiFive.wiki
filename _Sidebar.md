@@ -23,5 +23,8 @@
 [Vehicle Hash](https://github.com/Konijima/WikiFive/wiki/Vehicle-Hash)  
 [Vehicle Doors](https://github.com/Konijima/WikiFive/wiki/Vehicle-Doors)  
 [Vehicle Bones](https://github.com/Konijima/WikiFive/wiki/Vehicle-Bones)  
+[Vehicle Mod Types](https://github.com/Konijima/WikiFive/wiki/Vehicle-Mod-Types)  
+[Vehicle ToggleMod Types](https://github.com/Konijima/WikiFive/wiki/Vehicle-ToggleMod-Types)  
+[Vehicle Wheel Types](https://github.com/Konijima/WikiFive/wiki/Vehicle-Wheel-Types)  
 [Vehicle Driving Flags](https://github.com/Konijima/WikiFive/wiki/Vehicle-Driving-Flags)  
 [Weathers](https://github.com/Konijima/WikiFive/wiki/Weathers)  

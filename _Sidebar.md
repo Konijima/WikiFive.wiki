@@ -10,7 +10,7 @@
 [Fonts](https://github.com/Konijima/WikiFive/wiki/Fonts)  
 [Helmet Types](https://github.com/Konijima/WikiFive/wiki/Helmet-Types)  
 [KeyCodes](https://github.com/Konijima/WikiFive/wiki/KeyCodes)  
-[Markers/Checkpoints](https://github.com/Konijima/WikiFive/wiki/Markers-Checkpoints)  
+[Checkpoints](https://github.com/Konijima/WikiFive/wiki/Checkpoints)  
 [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/Parachute-Tints)  
 [Parachute States](https://github.com/Konijima/WikiFive/wiki/Parachute-States)  
 [Parachute Landing Types](https://github.com/Konijima/WikiFive/wiki/Parachute-Landing-Types)  

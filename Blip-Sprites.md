@@ -1,3 +1,8 @@
+### Usage: [Native DB](http://www.dev-c.com/nativedb/func/info/df735600a4696daf)  
+`void SET_BLIP_SPRITE(Blip blip, int spriteId)`
+
+***
+
 > Standard = 1
 
 > BigBlip = 2

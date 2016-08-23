@@ -1,531 +1,531 @@
-// Los Santos International Airport
+> // Los Santos International Airport
 
-AIRP = 0
+> AIRP = 0
 
 
 
-// Alamo Sea
+> // Alamo Sea
 
-ALAMO = 1
+> ALAMO = 1
 
 
 
-// Alta
+> // Alta
 
-ALTA = 2
+> ALTA = 2
 
 
 
-// Fort Zancudo
+> // Fort Zancudo
 
-ARMYB = 3
+> ARMYB = 3
 
 
 
-// Banham Canyon
+> // Banham Canyon
 
-BANHAMC = 4
+> BANHAMC = 4
 
 
 
-// Banning
+> // Banning
 
-BANNING = 5
+> BANNING = 5
 
 
 
-// Vespucci Beach
+> // Vespucci Beach
 
-BEACH = 6
+> BEACH = 6
 
 
 
-// Banham Canyon
+> // Banham Canyon
 
-BHAMCA = 7
+> BHAMCA = 7
 
 
 
-// Braddock Pass
+> // Braddock Pass
 
-BRADP = 8
+> BRADP = 8
 
 
 
-// Braddock Tunnel
+> // Braddock Tunnel
 
-BRADT = 9
+> BRADT = 9
 
 
 
-// Burton
+> // Burton
 
-BURTON = 10
+> BURTON = 10
 
 
 
-// Calafia Bridge
+> // Calafia Bridge
 
-CALAFB = 11
+> CALAFB = 11
 
 
 
-// Raton Canyon
+> // Raton Canyon
 
-CANNY = 12
+> CANNY = 12
 
 
 
-// Cassidy Creek
+> // Cassidy Creek
 
-CCREAK = 13
+> CCREAK = 13
 
 
 
-// Chamberlain Hills
+> // Chamberlain Hills
 
-CHAMH = 14
+> CHAMH = 14
 
 
 
-// Vinewood Hills
+> // Vinewood Hills
 
-CHIL = 15
+> CHIL = 15
 
 
 
-// Chumash
+> // Chumash
 
-CHU = 16
+> CHU = 16
 
 
 
-// Chiliad Mountain State Wilderness
+> // Chiliad Mountain State Wilderness
 
-CMSW = 17
+> CMSW = 17
 
 
 
-// Cypress Flats
+> // Cypress Flats
 
-CYPRE = 18
+> CYPRE = 18
 
 
 
-// Davis
+> // Davis
 
-DAVIS = 19
+> DAVIS = 19
 
 
 
-// Del Perro Beach
+> // Del Perro Beach
 
-DELBE = 20
+> DELBE = 20
 
 
 
-// Del Perro
+> // Del Perro
 
-DELPE = 21
+> DELPE = 21
 
 
 
-// Puerto Del Sol
+> // Puerto Del Sol
 
-DELSOL = 22
+> DELSOL = 22
 
 
 
-// Grand Senora Desert
+> // Grand Senora Desert
 
-DESRT = 23
+> DESRT = 23
 
 
 
-// Downtown
+> // Downtown
 
-DOWNT = 24
+> DOWNT = 24
 
 
 
-// Downtown Vinewood
+> // Downtown Vinewood
 
-DTVINE = 25
+> DTVINE = 25
 
 
 
-// East Vinewood
+> // East Vinewood
 
-EAST_V = 26
+> EAST_V = 26
 
 
 
-// El Burro Heights
+> // El Burro Heights
 
-EBURO = 27
+> EBURO = 27
 
 
 
-// El Gordo Lighthouse
+> // El Gordo Lighthouse
 
-ELGORL = 28
+> ELGORL = 28
 
 
 
-// Elysian Island
+> // Elysian Island
 
-ELYSIAN = 29
+> ELYSIAN = 29
 
 
 
-// Galilee
+> // Galilee
 
-GALFISH = 30
+> GALFISH = 30
 
 
 
-// GWC and Golfing Society
+> // GWC and Golfing Society
 
-golf = 31
+> golf = 31
 
 
 
-// Grapeseed
+> // Grapeseed
 
-GRAPES = 32
+> GRAPES = 32
 
 
 
-// Great Chaparral
+> // Great Chaparral
 
-GREATC = 33
+> GREATC = 33
 
 
 
-// Harmony
+> // Harmony
 
-HARMO = 34
+> HARMO = 34
 
 
 
-// Hawick
+> // Hawick
 
-HAWICK = 35
+> HAWICK = 35
 
 
 
-// Vinewood Racetrack
+> // Vinewood Racetrack
 
-HORS = 36
+> HORS = 36
 
 
 
-// Humane Labs and Research
+> // Humane Labs and Research
 
-HUMLAB = 37
+> HUMLAB = 37
 
 
 
-// Bolingbroke Penitentiary
+> // Bolingbroke Penitentiary
 
-JAIL = 38
+> JAIL = 38
 
 
 
-// Little Seoul
+> // Little Seoul
 
-KOREAT = 39
+> KOREAT = 39
 
 
 
-// Land Act Reservoir
+> // Land Act Reservoir
 
-LACT = 40
+> LACT = 40
 
 
 
-// Lago Zancudo
+> // Lago Zancudo
 
-LAGO = 41
+> LAGO = 41
 
 
 
-// Land Act Dam
+> // Land Act Dam
 
-LDAM = 42
+> LDAM = 42
 
 
 
-// Legion Square
+> // Legion Square
 
-LEGSQU = 43
+> LEGSQU = 43
 
 
 
-// La Mesa
+> // La Mesa
 
-LMESA = 44
+> LMESA = 44
 
 
 
-// La Puerta
+> // La Puerta
 
-LOSPUER = 45
+> LOSPUER = 45
 
 
 
-// Mirror Park
+> // Mirror Park
 
-MIRR = 46
+> MIRR = 46
 
 
 
-// Morningwood
+> // Morningwood
 
-MORN = 47
+> MORN = 47
 
 
 
-// Richards Majestic
+> // Richards Majestic
 
-MOVIE = 48
+> MOVIE = 48
 
 
 
-// Mount Chiliad
+> // Mount Chiliad
 
-MTCHIL = 49
+> MTCHIL = 49
 
 
 
-// Mount Gordo
+> // Mount Gordo
 
-MTGORDO = 50
+> MTGORDO = 50
 
 
 
-// Mount Josiah
+> // Mount Josiah
 
-MTJOSE = 51
+> MTJOSE = 51
 
 
 
-// Murrieta Heights
+> // Murrieta Heights
 
-MURRI = 52
+> MURRI = 52
 
 
 
-// North Chumash
+> // North Chumash
 
-NCHU = 53
+> NCHU = 53
 
 
 
-// N.O.O.S.E.
+> // N.O.O.S.E.
 
-NOOSE = 54
+> NOOSE = 54
 
 
 
-// Pacific Ocean
+> // Pacific Ocean
 
-OCEANA = 55
+> OCEANA = 55
 
 
 
-// Paleto Cove
+> // Paleto Cove
 
-PALCOV = 56
+> PALCOV = 56
 
 
 
-// Paleto Bay
+> // Paleto Bay
 
-PALETO = 57
+> PALETO = 57
 
 
 
-// Paleto Forest
+> // Paleto Forest
 
-PALFOR = 58
+> PALFOR = 58
 
 
 
-// Palomino Highlands
+> // Palomino Highlands
 
-PALHIGH = 59
+> PALHIGH = 59
 
 
 
-// Palmer-Taylor Power Station
+> // Palmer-Taylor Power Station
 
-PALMPOW = 60
+> PALMPOW = 60
 
 
 
-// Pacific Bluffs
+> // Pacific Bluffs
 
-PBLUFF = 61
+> PBLUFF = 61
 
 
 
-// Pillbox Hill
+> // Pillbox Hill
 
-PBOX = 62
+> PBOX = 62
 
 
 
-// Procopio Beach
+> // Procopio Beach
 
-PROCOB = 63
+> PROCOB = 63
 
 
 
-// Rancho
+> // Rancho
 
-RANCHO = 64
+> RANCHO = 64
 
 
 
-// Richman Glen
+> // Richman Glen
 
-RGLEN = 65
+> RGLEN = 65
 
 
 
-// Richman
+> // Richman
 
-RICHM = 66
+> RICHM = 66
 
 
 
-// Rockford Hills
+> // Rockford Hills
 
-ROCKF = 67
+> ROCKF = 67
 
 
 
-// Redwood Lights Track
+> // Redwood Lights Track
 
-RTRAK = 68
+> RTRAK = 68
 
 
 
-// San Andreas
+> // San Andreas
 
-SanAnd = 69
+> SanAnd = 69
 
 
 
-// San Chianski Mountain Range
+> // San Chianski Mountain Range
 
-SANCHIA = 70
+> SANCHIA = 70
 
 
 
-// Sandy Shores
+> // Sandy Shores
 
-SANDY = 71
+> SANDY = 71
 
 
 
-// Mission Row
+> // Mission Row
 
-SKID = 72
+> SKID = 72
 
 
 
-// Stab City
+> // Stab City
 
-SLAB = 73
+> SLAB = 73
 
 
 
-// Maze Bank Arena
+> // Maze Bank Arena
 
-STAD = 74
+> STAD = 74
 
 
 
-// Strawberry
+> // Strawberry
 
-STRAW = 75
+> STRAW = 75
 
 
 
-// Tataviam Mountains
+> // Tataviam Mountains
 
-TATAMO = 76
+> TATAMO = 76
 
 
 
-// Terminal
+> // Terminal
 
-TERMINA = 77
+> TERMINA = 77
 
 
 
-// Textile City
+> // Textile City
 
-TEXTI = 78
+> TEXTI = 78
 
 
 
-// Tongva Hills
+> // Tongva Hills
 
-TONGVAH = 79
+> TONGVAH = 79
 
 
 
-// Tongva Valley
+> // Tongva Valley
 
-TONGVAV = 80
+> TONGVAV = 80
 
 
 
-// Vespucci Canals
+> // Vespucci Canals
 
-VCANA = 81
+> VCANA = 81
 
 
 
-// Vespucci
+> // Vespucci
 
-VESP = 82
+> VESP = 82
 
 
 
-// Vinewood
+> // Vinewood
 
-VINE = 83
+> VINE = 83
 
 
 
-// RON Alternates Wind Farm
+> // RON Alternates Wind Farm
 
-WINDF = 84
+> WINDF = 84
 
 
 
-// West Vinewood
+> // West Vinewood
 
-WVINE = 85
+> WVINE = 85
 
 
 
-// Zancudo River
+> // Zancudo River
 
-ZANCUDO = 86
+> ZANCUDO = 86
 
 
 
-// Port of South Los Santos
+> // Port of South Los Santos
 
-ZP_ORT = 87
+> ZP_ORT = 87
 
 
 
-// Davis Quartz
+> // Davis Quartz
 
-ZQ_UAR = 88
+> ZQ_UAR = 88

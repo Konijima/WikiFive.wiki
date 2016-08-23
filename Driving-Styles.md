@@ -1,4 +1,4 @@
-[Goto gtaforums.com Full Documentation](http://gtaforums.com/topic/822314-guide-driving-styles/)
+[Visit Full Documentation Topic on GTAforum](http://gtaforums.com/topic/822314-guide-driving-styles/)
 
 > 1 - stop before vehicles
 

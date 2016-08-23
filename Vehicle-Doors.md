@@ -1,11 +1,19 @@
-> FrontRightDoor = 1
+### Usage: [Native DB](http://www.dev-c.com/nativedb/func/info/7c65dac73c35c862)
+`void SET_VEHICLE_DOOR_OPEN(Vehicle vehicle, int doorIndex, BOOL loose, BOOL openInstantly)`
+***
 
-> FrontLeftDoor = 0
+> 0 = Front Left Door
 
-> BackRightDoor = 3
+> 1 = Front Right Door
 
-> BackLeftDoor = 2
+> 2 = Back Left Door
 
-> Hood = 4
+> 3 = Back Right Door
 
-> Trunk = 5
+> 4 = Hood
+
+> 5 = Trunk
+
+> 6 = Back
+
+> 7 = Back2

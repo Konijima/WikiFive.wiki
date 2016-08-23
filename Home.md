@@ -5,4 +5,4 @@ I chose **GitHub** for the simplicity of it's design and the possibility to uplo
 ***
 
   
-![Wiki here --->](http://konijima.com/images/wikihere.png)
+![Wiki right here ->](http://konijima.com/images/WikiRightHere.png)

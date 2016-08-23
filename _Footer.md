@@ -1,2 +1,1 @@
-**Wiki** Contributors:
-[Konijima](https://github.com/Konijima)
+**Wiki** Contributors: [Konijima](https://github.com/Konijima)

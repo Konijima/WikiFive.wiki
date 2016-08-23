@@ -17,3 +17,5 @@
 > DarkGray = 40
 
 > Yellow = 66
+
+![Blip Colors By Skorpro](http://konijima.com/images/BlipColorsBySkorpro.png)

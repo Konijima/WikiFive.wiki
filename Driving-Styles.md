@@ -1,3 +1,5 @@
+[Full Documentation](http://gtaforums.com/topic/822314-guide-driving-styles/)
+
 > 1 - stop before vehicles
 
 > 2 - stop before peds

@@ -1,3 +1,8 @@
+### Usage: [](http://www.dev-c.com/nativedb/func/info/66e0276cc5f6b9da)
+`int CREATE_CHECKPOINT(int type, float posX1, float posY1, float posZ1, float posX2, float posY2, float posZ2, float radius, int colorR, int colorG, int colorB, int alpha, int reserved)`
+
+***
+
 > Traditional = 0
 
 > SmallArrow = 5

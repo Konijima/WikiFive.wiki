@@ -1,69 +1,72 @@
-> ActivateSwitchWheelAudio = 0
+`void SET_AUDIO_FLAG(char *flagName, BOOL toggle)`
+[Native Db Reference](http://www.dev-c.com/nativedb/func/info/b9efd5c25018725a)
 
-> AllowCutsceneOverScreenFade = 1
+> ActivateSwitchWheelAudio
 
-> AllowForceRadioAfterRetune = 2
+> AllowCutsceneOverScreenFade
 
-> AllowPainAndAmbientSpeechToPlayDuringCutscene = 3
+> AllowForceRadioAfterRetune
 
-> AllowPlayerAIOnMission = 4
+> AllowPainAndAmbientSpeechToPlayDuringCutscene
 
-> AllowPoliceScannerWhenPlayerHasNoControl = 5
+> AllowPlayerAIOnMission
 
-> AllowRadioDuringSwitch = 6
+> AllowPoliceScannerWhenPlayerHasNoControl
 
-> AllowRadioOverScreenFade = 7
+> AllowRadioDuringSwitch
 
-> AllowScoreAndRadio = 8
+> AllowRadioOverScreenFade
 
-> AllowScriptedSpeechInSlowMo = 9
+> AllowScoreAndRadio
 
-> AvoidMissionCompleteDelay = 10
+> AllowScriptedSpeechInSlowMo
 
-> DisableAbortConversationForDeathAndInjury = 11
+> AvoidMissionCompleteDelay
 
-> DisableAbortConversationForRagdoll = 12
+> DisableAbortConversationForDeathAndInjury
 
-> DisableBarks = 13
+> DisableAbortConversationForRagdoll
 
-> DisableFlightMusic = 14
+> DisableBarks
 
-> DisableReplayScriptStreamRecording = 15
+> DisableFlightMusic
 
-> EnableHeadsetBeep = 16
+> DisableReplayScriptStreamRecording
 
-> ForceConversationInterrupt = 17
+> EnableHeadsetBeep
 
-> ForceSeamlessRadioSwitch = 18
+> ForceConversationInterrupt
 
-> ForceSniperAudio = 19
+> ForceSeamlessRadioSwitch
 
-> FrontendRadioDisabled = 20
+> ForceSniperAudio
 
-> HoldMissionCompleteWhenPrepared = 21
+> FrontendRadioDisabled
 
-> IsDirectorModeActive = 22
+> HoldMissionCompleteWhenPrepared
 
-> IsPlayerOnMissionForSpeech = 23
+> IsDirectorModeActive
 
-> ListenerReverbDisabled = 24
+> IsPlayerOnMissionForSpeech
 
-> LoadMPData = 25
+> ListenerReverbDisabled
 
-> MobileRadioInGame = 26
+> LoadMPData
 
-> OnlyAllowScriptTriggerPoliceScanner = 27
+> MobileRadioInGame
 
-> PlayMenuMusic = 28
+> OnlyAllowScriptTriggerPoliceScanner
 
-> PoliceScannerDisabled = 29
+> PlayMenuMusic
 
-> ScriptedConvListenerMaySpeak = 30
+> PoliceScannerDisabled
 
-> SpeechDucksScore = 31
+> ScriptedConvListenerMaySpeak
 
-> SuppressPlayerScubaBreathing = 32
+> SpeechDucksScore
 
-> WantedMusicDisabled = 33
+> SuppressPlayerScubaBreathing
 
-> WantedMusicOnMission = 34
+> WantedMusicDisabled
+
+> WantedMusicOnMission

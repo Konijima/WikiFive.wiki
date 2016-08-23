@@ -10,6 +10,7 @@
 [Driving Styles](https://github.com/Konijima/WikiFive/wiki/Driving-Styles)  
 [Fonts](https://github.com/Konijima/WikiFive/wiki/Fonts)  
 [Helmet Types](https://github.com/Konijima/WikiFive/wiki/Helmet-Types)  
+[Intersect Options](https://github.com/Konijima/WikiFive/wiki/Intersect-Options)  
 [KeyCodes](https://github.com/Konijima/WikiFive/wiki/KeyCodes)  
 [Marker Types](https://github.com/Konijima/WikiFive/wiki/Marker-Types)  
 [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/Parachute-Tints)  

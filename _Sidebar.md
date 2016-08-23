@@ -14,6 +14,7 @@
 [Ped Bones](https://github.com/Konijima/WikiFive/wiki/Ped-Bones)  
 [Pickup Types](https://github.com/Konijima/WikiFive/wiki/Pickup-Types)  
 [Ragdoll Types](https://github.com/Konijima/WikiFive/wiki/Ragdoll-Types)  
+[Speech Names](https://github.com/Konijima/WikiFive/wiki/Speech-Names)  
 [Speech Modifiers](https://github.com/Konijima/WikiFive/wiki/Speech-Modifiers)  
 [Vehicle Hash](https://github.com/Konijima/WikiFive/wiki/Vehicle-Hash)  
 [Vehicle Bones](https://github.com/Konijima/WikiFive/wiki/Vehicle-Bones)  

@@ -7,6 +7,7 @@
 [Controls](https://github.com/Konijima/WikiFive/wiki/Controls)  
 [Driving Styles](https://github.com/Konijima/WikiFive/wiki/Driving-Styles)  
 [Fonts](https://github.com/Konijima/WikiFive/wiki/Fonts)  
+[Helmet Types](https://github.com/Konijima/WikiFive/wiki/Helmet-Types)  
 [KeyCodes](https://github.com/Konijima/WikiFive/wiki/KeyCodes)  
 [Markers/Checkpoints](https://github.com/Konijima/WikiFive/wiki/Markers-Checkpoints)  
 [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/Parachute-Tints)  

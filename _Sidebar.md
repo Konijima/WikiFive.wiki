@@ -36,6 +36,6 @@
 [Weapon Groups](https://github.com/Konijima/WikiFive/wiki/Weapon-Groups)  
 [Weapon Display Names](https://github.com/Konijima/WikiFive/wiki/Weapon-Display-Names)  
 [Weapon Component Hash](https://github.com/Konijima/WikiFive/wiki/Weapon-Component-Hash)  
-[Weathers](https://github.com/Konijima/WikiFive/wiki/Weathers)  
+[Weather Types](https://github.com/Konijima/WikiFive/wiki/Weather-Types)  
 [Window Title](https://github.com/Konijima/WikiFive/wiki/Window-Title)  
 [ZoneID](https://github.com/Konijima/WikiFive/wiki/ZoneID)  

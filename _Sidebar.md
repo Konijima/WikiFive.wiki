@@ -31,4 +31,5 @@
 [Weapon Tints](https://github.com/Konijima/WikiFive/wiki/Weapon-Tints)  
 [Weapon Hash](https://github.com/Konijima/WikiFive/wiki/Weapon-Hash)  
 [Weapon Groups](https://github.com/Konijima/WikiFive/wiki/Weapon-Groups)  
+[Weapon Display Names](https://github.com/Konijima/WikiFive/wiki/Weapon-Display-Names)  
 [Weathers](https://github.com/Konijima/WikiFive/wiki/Weathers)  

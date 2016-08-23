@@ -288,9 +288,9 @@
 `Speech_Params_Shouted_Critical`
 
 ### FULL LIST OF SPEECHES
-// Credit to Vrock_wave for these
-// Can be pasted directly into a spreadsheet
-// speechName	speechParam
+// Credit to Vrock_wave for these  
+// Can be pasted directly into a spreadsheet  
+// speechName	speechParam  
 
 `Apology_No_Trouble	Speech_Params_Force_Shouted_Critical`
 

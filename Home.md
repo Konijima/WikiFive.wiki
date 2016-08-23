@@ -2,6 +2,7 @@
 ### Lists:
 [Blip Sprites](https://github.com/Konijima/WikiFive/wiki/Blip-Sprites)  
 [Driving Styles](https://github.com/Konijima/WikiFive/wiki/Driving-Styles)  
+[Markers/Checkpoints](https://github.com/Konijima/WikiFive/wiki/Markers-Checkpoints)  
 [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/Parachute-Tints)  
 [Parachute States](https://github.com/Konijima/WikiFive/wiki/Parachute-States)  
 [Parachute Landing Types](https://github.com/Konijima/WikiFive/wiki/Parachute-Landing-Types)  

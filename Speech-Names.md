@@ -1,4 +1,4 @@
-*** List of Speech Names found in gtav.ysc.decompiled (28 May 2015)
+### List of Speech Names found in gtav.ysc.decompiled (28 May 2015)
 
 `APOLOGY_NO_TROUBLE`
 
@@ -210,7 +210,7 @@
 
 `TAKE_COVER`
 
-*** FULL LIST OF speechParam
+### FULL LIST OF speechParam
 // Credit to an anonymous for these
 
 `Speech_Params_Standard`
@@ -287,7 +287,7 @@
 
 `Speech_Params_Shouted_Critical`
 
-*** FULL LIST OF SPEECHES
+### FULL LIST OF SPEECHES
 // Credit to Vrock_wave for these
 // Can be pasted directly into a spreadsheet
 // speechName	speechParam

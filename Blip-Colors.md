@@ -1,4 +1,4 @@
-Usage: [Native DB](http://www.dev-c.com/nativedb/func/info/03d7fb09e75d6b7e)  
+### Usage: [Native DB](http://www.dev-c.com/nativedb/func/info/03d7fb09e75d6b7e)  
 `void SET_BLIP_COLOUR(Blip blip, int color)`  
 
 ***

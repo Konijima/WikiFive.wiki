@@ -6,6 +6,7 @@
 [Blip Sprites](https://github.com/Konijima/WikiFive/wiki/Blip-Sprites)  
 [Controls](https://github.com/Konijima/WikiFive/wiki/Controls)  
 [Driving Styles](https://github.com/Konijima/WikiFive/wiki/Driving-Styles)  
+[Fonts](https://github.com/Konijima/WikiFive/wiki/Fonts)  
 [KeyCodes](https://github.com/Konijima/WikiFive/wiki/KeyCodes)  
 [Markers/Checkpoints](https://github.com/Konijima/WikiFive/wiki/Markers-Checkpoints)  
 [Parachute Tints](https://github.com/Konijima/WikiFive/wiki/Parachute-Tints)  

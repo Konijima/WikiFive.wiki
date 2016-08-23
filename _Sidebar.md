@@ -26,5 +26,6 @@
 [Vehicle Mod Types](https://github.com/Konijima/WikiFive/wiki/Vehicle-Mod-Types)  
 [Vehicle ToggleMod Types](https://github.com/Konijima/WikiFive/wiki/Vehicle-ToggleMod-Types)  
 [Vehicle Wheel Types](https://github.com/Konijima/WikiFive/wiki/Vehicle-Wheel-Types)  
+[Vehicle Window Indexes](https://github.com/Konijima/WikiFive/wiki/Vehicle-Window-Indexes)  
 [Vehicle Driving Flags](https://github.com/Konijima/WikiFive/wiki/Vehicle-Driving-Flags)  
 [Weathers](https://github.com/Konijima/WikiFive/wiki/Weathers)  

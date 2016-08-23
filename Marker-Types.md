@@ -1,3 +1,7 @@
+### Usage: [Native DB](http://www.dev-c.com/nativedb/func/info/28477ec23d892089)  
+`void DRAW_MARKER(int type, float posX, float posY, float posZ, float dirX, float dirY, float dirZ, float rotX, float rotY, float rotZ, float scaleX, float scaleY, float scaleZ, int colorR, int colorG, int colorB, int alpha, BOOL bobUpAndDown, BOOL faceCamera, int p19, BOOL rotate, char *textureDict, char *textureName, BOOL drawOnEnts)`
+***
+
 > UpsideDownCone = 0
 
 > VerticalCylinder = 1

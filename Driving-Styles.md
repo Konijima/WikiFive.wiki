@@ -1,4 +1,6 @@
-[Visit Full Documentation Topic on GTAforum](http://gtaforums.com/topic/822314-guide-driving-styles/)
+### [GTA Forums Documentation](http://gtaforums.com/topic/822314-guide-driving-styles/)
+
+***
 
 > None = 0
 

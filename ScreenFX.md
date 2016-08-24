@@ -1,5 +1,5 @@
 ### Usage: [Native DB](http://www.dev-c.com/nativedb/func/info/2206bf9a37b7f724)
-`void _START_SCREEN_EFFECT(char *effectName, int duration, BOOL looped)`
+`void _START_SCREEN_EFFECT(char *effectName, int duration, BOOL looped)`  
 Visit [Audio-Flags](https://github.com/Konijima/WikiFive/wiki/Audio-Flags) for audio effect
 ***
 

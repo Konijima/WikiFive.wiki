@@ -1,6 +1,7 @@
-### Usage: [View Native Db Reference](http://www.dev-c.com/nativedb/func/info/b9efd5c25018725a)  
+### Usage: [Native DB](http://www.dev-c.com/nativedb/func/info/b9efd5c25018725a)  
 `void SET_AUDIO_FLAG(char *flagName, BOOL toggle)`  
-
+  
+Visit [ScreenFX](https://github.com/Konijima/WikiFive/wiki/ScreenFX) for screen effect
 ***
 
 > ActivateSwitchWheelAudio

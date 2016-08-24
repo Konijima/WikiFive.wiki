@@ -23,6 +23,8 @@
 [Radio Names](https://github.com/Konijima/WikiFive/wiki/Radio-Names)  
 [Radio Stations](https://github.com/Konijima/WikiFive/wiki/Radio-Stations)  
 [Ragdoll Types](https://github.com/Konijima/WikiFive/wiki/Ragdoll-Types)  
+[ScreenFX](https://github.com/Konijima/WikiFive/wiki/ScreenFX)  
+[Scenario](https://github.com/Konijima/WikiFive/wiki/Scenario)  
 [Speech Names](https://github.com/Konijima/WikiFive/wiki/Speech-Names)  
 [Speech Modifiers](https://github.com/Konijima/WikiFive/wiki/Speech-Modifiers)  
 [Vehicle Hash](https://github.com/Konijima/WikiFive/wiki/Vehicle-Hash)  

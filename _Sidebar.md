@@ -1,6 +1,6 @@
 ![WikiV](https://camo.githubusercontent.com/f8a966ec6c29903673fb7061debbfa1c3a6d2c39/687474703a2f2f6b6f6e696a696d612e636f6d2f57696b69562e706e67)  
 ### Lists:
-[All Props](https://github.com/Konijima/WikiFive/wiki/All-Props)
+[All Props](https://github.com/Konijima/WikiFive/wiki/All-Props)  
 [Audio Flags](https://github.com/Konijima/WikiFive/wiki/Audio-Flags)  
 [Buttons](https://github.com/Konijima/WikiFive/wiki/Buttons)  
 [Blip Colors](https://github.com/Konijima/WikiFive/wiki/Blip-Colors)  

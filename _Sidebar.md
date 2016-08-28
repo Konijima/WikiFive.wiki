@@ -10,6 +10,7 @@
 [Driving Styles](https://github.com/Konijima/WikiFive/wiki/Driving-Styles)  
 [Fonts](https://github.com/Konijima/WikiFive/wiki/Fonts)  
 [Helmet Types](https://github.com/Konijima/WikiFive/wiki/Helmet-Types)  
+[HUD Components](https://github.com/Konijima/WikiFive/wiki/HUD-Components)  
 [Intersect Options](https://github.com/Konijima/WikiFive/wiki/Intersect-Options)  
 [Justify Types](https://github.com/Konijima/WikiFive/wiki/Justify-Types)  
 [KeyCodes](https://github.com/Konijima/WikiFive/wiki/KeyCodes)  

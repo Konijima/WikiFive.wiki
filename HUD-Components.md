@@ -1,3 +1,7 @@
+
+
+***
+
 > HUD = 0
 
 > HUD_WANTED_STARS = 1

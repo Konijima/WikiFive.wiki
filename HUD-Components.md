@@ -1,4 +1,7 @@
-
+### Usage: [Native DB](http://www.dev-c.com/nativedb/func/info/bc4c9ea5391ecc0d)  
+`BOOL IS_HUD_COMPONENT_ACTIVE(int id)`  
+`void HIDE_HUD_COMPONENT_THIS_FRAME(int id)`  
+`void SHOW_HUD_COMPONENT_THIS_FRAME(int id)`  
 
 ***
 

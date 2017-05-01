@@ -1,4 +1,3 @@
-![WikiV]
 ### Lists:
 [All Props](https://github.com/Konijima/WikiFive/wiki/All-Props)  
 [Audio Flags](https://github.com/Konijima/WikiFive/wiki/Audio-Flags)  
